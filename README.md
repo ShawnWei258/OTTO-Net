@@ -1,4 +1,5 @@
-## Project Availability
+## Code Availability
 
-Because the project size exceeds GitHub’s limits, we packaged the project code into a ZIP file and shared it via Google Drive. At present, the training framework and checkpoints for **OTTO-Net + semantic segmentation** have already been shared. The complete project, including the **object detection training framework**, will be fully released after the paper is accepted. 
-The Google Drive Share Link is:
+Because the project size exceeds GitHub’s limits, the project code has been packaged into a ZIP file and shared via Google Drive. Currently, the training framework and checkpoints for **OTTO-Net + semantic segmentation** are available. The complete project, including the **object detection training framework**, will be fully released upon acceptance of the paper.
+
+The code is available [here](https://drive.google.com/file/d/16Nj8BvxnbgSuuqY4Ch9zpuHKn54t5pQy/view?usp=drive_link).
